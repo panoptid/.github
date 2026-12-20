@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Report a Security Vulnerability
+    url: https://github.com/panoptid/.github/blob/main/SECURITY.md
+    about: Report vulnerabilities privately via GitHub Security Advisories or security@panoptid.online, never in a public issue.
   - name: Integration Documentation & OpenAPI
     url: https://panoptid.online/docs/
     about: Language-agnostic HTTP/HMAC guide, golden test vectors, and OpenAPI 3.1.0 spec.
