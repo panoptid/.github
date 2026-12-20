@@ -9,7 +9,9 @@ We take the security and privacy of PanoptID Argus and all official SDKs serious
 Instead, please report them privately using one of the following channels:
 
 1. **GitHub Security Advisories (preferred):** Open a private vulnerability report directly in the affected repository under **Security → Advisories → Report a vulnerability**.
-2. **Pilot / Security Contact Form:** Submit a report via [panoptid.online/#pilot](https://panoptid.online/#pilot) marked `[SECURITY]`.
+2. **Email:** Send the report to [security@panoptid.online](mailto:security@panoptid.online). This address is reserved for vulnerability reports.
+
+Please do not submit security reports through the pilot request form on panoptid.online.
 
 ### What to Include
 
