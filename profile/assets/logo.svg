@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" role="img" aria-label="PanoptID logo">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#152544" />
+      <stop offset="68%" stop-color="#0d1426" />
+      <stop offset="100%" stop-color="#0a0f1c" />
+    </radialGradient>
+    <radialGradient id="irisGrad" cx="46%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#38d9f5" />
+      <stop offset="48%" stop-color="#16a3e8" />
+      <stop offset="88%" stop-color="#0b7ec9" />
+      <stop offset="100%" stop-color="#0a6cb0" />
+    </radialGradient>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="specBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.8" />
+    </filter>
+  </defs>
+
+  <rect width="256" height="256" rx="52" fill="url(#bgGlow)" />
+
+  <!-- Subtle iris outer halo -->
+  <circle cx="128" cy="128" r="50" fill="#16a3e8" opacity="0.12" />
+
+  <!-- Eye contour -->
+  <path
+    d="M42 128C65 92 94 74 128 74C162 74 191 92 214 128C191 164 162 182 128 182C94 182 65 164 42 128Z"
+    stroke="#2ec4b6"
+    stroke-width="4"
+    stroke-linejoin="round"
+    filter="url(#softGlow)"
+  />
+
+  <!-- Iris -->
+  <circle cx="128" cy="128" r="44" fill="url(#irisGrad)" />
+  <circle cx="128" cy="128" r="35" stroke="#5eead4" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="3 5" />
+
+  <!-- Pupil -->
+  <circle cx="128" cy="128" r="19" fill="#0a0f1c" />
+
+  <!-- Specular highlight -->
+  <circle cx="115" cy="115" r="7" fill="#ffffff" opacity="0.9" filter="url(#specBlur)" />
+  <circle cx="115" cy="115" r="4.5" fill="#ffffff" opacity="0.95" />
+
+  <!-- 12 orbital signal nodes (Teal / Amber / Cyan-Blue clockwise) -->
+  <g stroke-width="3.6" fill="#0a0f1c">
+    <circle cx="128" cy="24" r="6.2" stroke="#2ec4b6" />
+    <circle cx="180" cy="37.9" r="6.2" stroke="#eab348" />
+    <circle cx="218.1" cy="76" r="6.2" stroke="#16a3e8" />
+    <circle cx="232" cy="128" r="6.2" stroke="#2ec4b6" />
+    <circle cx="218.1" cy="180" r="6.2" stroke="#eab348" />
+    <circle cx="180" cy="218.1" r="6.2" stroke="#16a3e8" />
+    <circle cx="128" cy="232" r="6.2" stroke="#2ec4b6" />
+    <circle cx="76" cy="218.1" r="6.2" stroke="#eab348" />
+    <circle cx="37.9" cy="180" r="6.2" stroke="#16a3e8" />
+    <circle cx="24" cy="128" r="6.2" stroke="#2ec4b6" />
+    <circle cx="37.9" cy="76" r="6.2" stroke="#eab348" />
+    <circle cx="76" cy="37.9" r="6.2" stroke="#16a3e8" />
+  </g>
+</svg>
