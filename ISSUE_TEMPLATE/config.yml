@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Integration Documentation & OpenAPI
+    url: https://panoptid.online/docs/
+    about: Language-agnostic HTTP/HMAC guide, golden test vectors, and OpenAPI 3.1.0 spec.
+  - name: Request a Shadow Pilot
+    url: https://panoptid.online/#pilot
+    about: Contact the PanoptID team to start a self-hosted shadow pilot.
+  - name: Telegram Updates (@PanoptID)
+    url: https://t.me/PanoptID
+    about: Official release announcements and antifraud engineering notes.

@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a bug in a PanoptID SDK or tool
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do **not** include real API keys, HMAC secrets, or real user phone numbers/IPs.
+        For security vulnerabilities, see `SECURITY.md` instead of opening a public issue.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SDK & Runtime Version
+      placeholder: "e.g. panoptid/argus-php v1.0.0, PHP 8.3"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Code snippet, configuration (with secrets redacted), or test case.
+    validations:
+      required: false
