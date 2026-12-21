@@ -24,9 +24,9 @@
 **PanoptID Argus** is a low-latency, self-hosted antifraud engine and network intelligence service designed to stop SMS/OTP pumping, credential stuffing, and network abuse — completely inside your own infrastructure.
 
 - **Zero Direct PII Storage:** User identifiers are hashed client-side using domain-separated, key-versioned `HMAC-SHA256` (`v1:<64-hex>`). Raw phone numbers (`phone_prefix >= 8` digits) are rejected at the API boundary (`422 pii_rejected`), and audit IPs are truncated to `/24` and `/48`.
-- **Sub-5 ms Evaluation & Compact Footprint:** Single static Go binary (`CGO_ENABLED=0`), local `mmap` Geo/ASN/NetType databases, 2-RTT Valkey/Redis velocity windows with fail-open circuit breaker, and `< 100 MiB` total stack RAM.
-- **License-Clean Datasets:** Built exclusively from allow-listed sources — DB-IP City Lite (`CC BY 4.0`), RIPE NCC RIS Whois, Tor Project exit list, and official AWS / GCP / Cloudflare ranges. Zero MaxMind or ShareAlike obligations.
-- **Zero-Risk Shadow → Enforce Rollout:** Measure statistical 95% upper-bound false-positive rates (`UCB95 FPR < 0.5%`) and prevented SMS spend on live traffic before promoting individual rules to `enforce`, with instant `SIGHUP` rollback.
+- **Sub-5 ms Evaluation & Compact Footprint:** Self-contained deployment with zero runtime dependencies, in-memory IP intelligence, fail-open velocity protection, and `< 100 MiB` total stack RAM.
+- **Commercially Clean Datasets:** Local geolocation, ASN, and network-classification intelligence built exclusively from commercially clean sources — zero restrictive licensing obligations.
+- **Zero-Risk Shadow → Enforce Rollout:** Measure exact per-rule accuracy, false-positive impact, and prevented SMS spend on live traffic before promoting individual rules to `enforce`, with zero-downtime instant rollback.
 
 ---
 
