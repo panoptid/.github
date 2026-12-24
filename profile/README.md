@@ -37,6 +37,7 @@
 | **PHP (7.4 – 8.5), Yii2, Yii3** | [`panoptid/argus-php`](https://github.com/panoptid/argus-php) | [`panoptid/argus-php`](https://packagist.org/packages/panoptid/argus-php) (Packagist) | Zero required runtime deps, Yii2 & Yii3 adapters, fail-open circuit breaker, `bin/argus-doctor` |
 | **Go (1.22+)** | [`panoptid/argus-go`](https://github.com/panoptid/argus-go) | [`github.com/panoptid/argus-go`](https://pkg.go.dev/github.com/panoptid/argus-go) | Zero external deps, HTTP/2 keep-alive pooling, context deadlines, `cmd/argus-doctor` |
 | **C# / .NET (`netstandard2.0` + `.NET 8+`)** | [`panoptid/argus-dotnet`](https://github.com/panoptid/argus-dotnet) | [`Panoptid.Argus`](https://www.nuget.org/packages/Panoptid.Argus) (NuGet) | Zero deps on .NET 8+, `AddArgusClient()` + `IHttpClientFactory`, `IDistributedCache` breaker, `argus-doctor` |
+| **TypeScript / Node.js (20+) & Bun** | [`panoptid/argus-ts`](https://github.com/panoptid/argus-ts) | [`@panoptid/argus`](https://www.npmjs.com/package/@panoptid/argus) (npm) | Zero runtime deps, dual ESM/CJS, Express, Fastify & NestJS adapters, `argus-doctor` |
 | **Any Other Language** | [Integration Guide](https://panoptid.online/docs/) | Direct HTTPS REST + HMAC | Golden HMAC-SHA256 test vectors, RTT timeout matrix, downloadable OpenAPI 3.1.0 |
 
 ---
