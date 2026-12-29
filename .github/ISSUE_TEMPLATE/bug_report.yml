@@ -19,7 +19,7 @@ body:
     id: version
     attributes:
       label: SDK & Runtime Version
-      placeholder: "e.g. panoptid/argus-php v1.0.0, PHP 8.3"
+      placeholder: "e.g. panoptid/argus-php v3.0.0, PHP 8.3"
     validations:
       required: true
   - type: textarea
